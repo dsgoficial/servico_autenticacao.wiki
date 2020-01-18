@@ -53,13 +53,13 @@ Se recomenda a utilização do [PM2](http://pm2.keymetrics.io/) para executar o 
 
 Realizar o download do repositório e extrair o conteúdo.
 
-Navegar até a pasta executar o comando `npm run install-all` para instalar todas as dependências. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
+Navegar até a pasta executar o comando `npm run install-all` para instalar todas as dependências. É necessário acesso à internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
 Executar o comando `npm run create-docs` para criação das páginas estáticas de documentação do código.
 
 Executar o comando `npm run build` para criação de uma _build_ do cliente web.
 
-Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
+Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _config.env_ serão criados. As seguintes perguntas serão feitas:
 1. Qual é endereço de IP do banco de dados PostgreSQL?
 2. Qual é a porta do banco de dados PostgreSQL?
 3. Qual é o nome do usuário do PostgreSQL para interação com o Serviço de Autenticação (já existente no banco de dados e ser superusuario)?
@@ -73,7 +73,7 @@ Executar o comando `npm run config` para configurar o serviço. Uma série de pe
 
 Caso a configuração já tenha sido feita (arquivo config.env já existe) retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
 
-O usuário criado nas pergunras 8,9,10 são internos ao Serviço de Autenticação e será utilizado no cliente web.
+O usuário criado nas perguntas 8, 9 e 10 é interno ao Serviço de Autenticação e será utilizado no cliente web.
 
 # Iniciando o serviço
 
@@ -82,6 +82,6 @@ Executar o comando `npm run start` para iniciar o serviço utilizando o PM2. Par
 - `pm2 list`: lista todos os serviços sendo executados pelo PM2
 - `pm2 log auth-server`: permite ver os logs gerados pelo serviço
 - `pm2 stop auth-server`: finaliza o serviço
-- `pm2 monit`: permite o monitoramento do serviços executados pelo PM2
+- `pm2 monit`: permite o monitoramento dos serviços executados pelo PM2
 
 Após iniciar o serviço basta acessar `http://[IP]:[PORTA]` no navegador.
