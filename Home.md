@@ -8,12 +8,13 @@ Serviço em Node.js e Cliente Web para autenticação de usuários. Sua utiliza�
 - [Sistema de Pedidos da Mapoteca](https://github.com/1cgeo/mapoteca)
 - [DSGDocs](https://github.com/1cgeo/DSGDocs)
 - [SAP Dashboard](https://github.com/1cgeo/sap_dashboard)
+- Sistema de Controle de Recursos Humanos
 
 # Pré-requisitos para instalação
 
 ## Instalação do NodeJS
 
-O serviço do FME Manager foi testado no NodeJS versão 10.14. Instalar esta versão, ou versão LTS superior.
+O serviço foi testado no NodeJS versão 10.14. Instalar esta versão, ou versão LTS superior.
 É necessário o NodeJS, e o [NPM](https://www.npmjs.com/), normalmente instalados juntos.
 
 ### Windows
@@ -42,7 +43,7 @@ Nas distribuições baseadas em CentOS, o repositório para versões 7 e 8 não 
 
 ## Instalação do PostgreSQL
 
-É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço do FME Manager, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6, 10.6 e 11.1 .
+É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6, 10.6 e 11.1 .
 
 ## Instalação do PM2 de forma global
 
