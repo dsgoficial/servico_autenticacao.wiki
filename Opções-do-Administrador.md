@@ -9,7 +9,7 @@ Na seção _Dashboard_ o administrador pode:
 - Visualizar logins por dia por aplicação e por usuário
 - Verificar usuários logados no dia
 
-[[/images/dashboard.PNG|Dashboard]]
+[[/images/dashboard.JPG|Dashboard]]
 
 ## Gerenciar usuários
 
@@ -29,7 +29,7 @@ Na seção _Autorizar usuários_ o administrador pode:
 - Remover a autorização de múltiplos usuários
 - Resetar a senha de múltiplos usuários
 
-[[/images/autorizacao_usuario.PNG|Autorizando Usuários]]
+[[/images/autorizacao_usuario.JPG|Autorizando Usuários]]
 
 ## Gerenciar aplicações
 
@@ -38,6 +38,6 @@ Na seção _Gerenciar aplicações_ o administrador pode:
 - Remover as novas aplicações adicionadas
 - Alterar as novas aplicações adicionadas
 
-[[/images/gerenciar_aplicacoes.PNG|Gerenciar aplicações]]
+[[/images/gerenciar_aplicacoes.JPG|Gerenciar aplicações]]
 
 As aplicações padrão do sistema não podem ser modificadas ou deletadas, porém o administrator pode torna-las inativas.
