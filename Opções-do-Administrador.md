@@ -29,7 +29,7 @@ Na seção _Autorizar usuários_ o administrador pode:
 - Remover a autorização de múltiplos usuários
 - Resetar a senha de múltiplos usuários
 
-[[/images/autorizacao_usuario.JPG|Autorizando Usuários]]
+[[/images/autorizacao_usuario.jpg|Autorizando Usuários]]
 
 ## Gerenciar aplicações
 
