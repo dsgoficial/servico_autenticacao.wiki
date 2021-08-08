@@ -1,6 +1,4 @@
-# Opções do Administrador
-
-## Dashboard
+# Dashboard
 
 Na seção _Dashboard_ o administrador pode:
 
@@ -11,7 +9,7 @@ Na seção _Dashboard_ o administrador pode:
 
 [[/images/dashboard.JPG|Dashboard]]
 
-## Gerenciar usuários
+# Gerenciar usuários
 
 Na seção _Gerenciar usuários_ o administrador pode:
 
@@ -21,7 +19,7 @@ Na seção _Gerenciar usuários_ o administrador pode:
 - Promover usuários a administradores (e remover o privilégio de administrador)
 - Exportar lista de usuários como CSV ou PDF
 
-## Autorizar usuários
+# Autorizar usuários
 
 Na seção _Autorizar usuários_ o administrador pode:
 
@@ -31,7 +29,7 @@ Na seção _Autorizar usuários_ o administrador pode:
 
 [[/images/autorizacao_usuario.jpg|Autorizando Usuários]]
 
-## Gerenciar aplicações
+# Gerenciar aplicações
 
 Na seção _Gerenciar aplicações_ o administrador pode:
 - Adicionar novas aplicações

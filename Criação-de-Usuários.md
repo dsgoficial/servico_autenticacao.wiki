@@ -1,6 +1,4 @@
-# Criação de Usuários
-
-## Criação pelo Usuário
+# Criação pelo Usuário
 
 Na tela principal o usuário deve clicar em "Criar novo usuário" e preencher o formulário.
 
@@ -8,7 +6,7 @@ Na tela principal o usuário deve clicar em "Criar novo usuário" e preencher o 
 
 Uma vez enviado o formuário o usuário deve ser autorizado por um administrador de forma a permitir o login.
 
-## Autorizando Usuários
+# Autorizando Usuários
 
 O administrador deve logar no sistema e acessar a seção "Autorizar Usuários" na aba lateral.
 
@@ -17,7 +15,7 @@ Nesta seção os usuários que devem ser autorizados podem ser selecionados e o 
 [[/images/autorizacao_usuario_2.jpg|Autorizando Usuários]]
 
 
-## Criação pelo Administrador
+# Criação pelo Administrador
 
 O administrador deve logar no sistema e acessar a seção "Gerenciar Usuários" na aba lateral. Nesta seção é possível clicar em "Adicionar Usuário'.
 
