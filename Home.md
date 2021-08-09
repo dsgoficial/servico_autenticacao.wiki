@@ -5,6 +5,8 @@ Serviço em Node.js e Cliente Web para autenticação de usuários. Sua utiliza�
 - [Sistema de Apoio a Produção (SAP)](https://github.com/1cgeo/sap)
 - [Gerenciador do FME](https://github.com/1cgeo/gerenciador_fme)
 
+O Serviço de Autenticação somente gerencia a autenticação de usuários (verificação a identidade do usuário). Cada aplicação deve gerenciar a autorização dos usuários (privilégios que são concedidos a determinado usuário ao utilizar uma aplicação).
+
 # Seções
 
 [[Instalação|Instalação]]
