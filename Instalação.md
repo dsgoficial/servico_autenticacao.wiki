@@ -41,7 +41,7 @@ Se recomenda a utilização do [PM2](http://pm2.keymetrics.io/) para executar o 
 
 Realizar o download do repositório e extrair o conteúdo.
 
-Navegar até a pasta executar o comando `npm run install-all` para instalar todas as dependências. É necessário acesso à internet. Dependendo da rede pode ser necessário a configuração de proxy.
+Navegar até a pasta que foi extraída e executar o comando `npm run install-all` para instalar todas as dependências. É necessário acesso à internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
 Executar o comando `npm run build` para criação de uma _build_ do cliente web.
 
