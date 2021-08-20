@@ -18,7 +18,7 @@ O Serviço de Autenticação tem as seguintes funcionalidades:
 - Resetar senha e ativar usuários: permite o administrador resetar senhas de usuários (caso tenham esquecido) e ativar usuários que criaram seu próprio login; e
 - Gerenciar aplicações: permite o administrador definir que aplicações podem utilizar o Serviço de Autenticação.
 
-# Seções
+## Seções
 
 [[Instalação|Instalação]]
 
