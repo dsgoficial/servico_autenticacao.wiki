@@ -2,7 +2,7 @@
 
 ## Instalação do NodeJS
 
-O serviço foi testado no NodeJS versão 14.15. Instalar esta versão, ou versão LTS superior.
+O serviço foi testado no NodeJS versão 16.15. Instalar esta versão, ou versão LTS superior.
 É necessário o NodeJS, e o [NPM](https://www.npmjs.com/), normalmente instalados juntos.
 
 ### Windows
