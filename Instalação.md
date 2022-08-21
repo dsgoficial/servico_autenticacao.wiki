@@ -9,6 +9,8 @@ O serviço foi testado no NodeJS versão 16.15. Instalar esta versão, ou versã
 
 Basta realizar o download do instalador no site do [NodeJs](https://nodejs.org/en/).
 
+Caso haja dúvida se já possui node e o npm instalados, é possível verificar se já possui npm instalado digitando `node -v` e `npm-v` no terminal. Se possuir o comando irá retornar v<version>, por exemplo "v16.15.1". (Deve ser igual ou superior 16.15)
+
 ### Linux
 
 Nas distribuições baseadas em Ubuntu, os repositórios das versões 16.04 e 18.04 não possuem a versão adequada para o sap. Sendo assim, é necessário adicionar repositórios adicionais por meio do recurso curl:
@@ -41,7 +43,7 @@ Se recomenda a utilização do [PM2](http://pm2.keymetrics.io/) para executar o 
 
 Realizar o download do repositório e extrair o conteúdo.
 
-Navegar até a pasta que foi extraída e executar o comando `npm run install-all` para instalar todas as dependências. É necessário acesso à internet. Dependendo da rede pode ser necessário a configuração de proxy.
+Navegar até a pasta que foi extraída e executar o comando `npm run install-all` para instalar todas as dependências. É necessário acesso à internet. Dependendo da rede pode ser necessário a configuração de proxy. Podem ocorrer avisos de vulnerabilidades nas dependências, porém é esperado.
 
 Executar o comando `npm run build` para criação de uma _build_ do cliente web.
 
