@@ -36,6 +36,13 @@ Nas distribuições baseadas em CentOS, o repositório para versões 7 e 8 não 
 
 É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço, porém deve ser possível ter o acesso via rede. O serviço foi testado na versão 13.
 
+## Configuração do proxy
+
+Caso se utilize um servidor proxy pode ser necessário configurar as variáveis de proxy:
+
+`SET HTTP_PROXY=http://{user}:{password}@{server}:{port}`
+`SET HTTPS_PROXY=http://{user}:{password}@{server}:{port}`
+
 ## Instalação do PM2 de forma global
 
 Se recomenda a utilização do [PM2](http://pm2.keymetrics.io/) para executar o serviço. Basta executar o comando `npm install pm2 -g`.
